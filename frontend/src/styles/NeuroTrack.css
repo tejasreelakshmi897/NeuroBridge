@@ -1,0 +1,709 @@
+.neurotrack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #203f46;
+  min-width: 0;
+}
+
+.neurotrack * {
+  box-sizing: border-box;
+}
+
+.track-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.track-kicker {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #466b58;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.track-header h1 {
+  font-size: 2.3em;
+  margin: 10px 0;
+  line-height: 1.3;
+}
+
+.track-header p {
+  color: #506568;
+  line-height: 1.8;
+}
+
+/* BUTTONS */
+
+.track-primary,
+.track-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.9em;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.track-primary {
+  background: #e8c581;
+  color: #203f46;
+  border: 1px solid #c8a25f;
+}
+
+.track-outline {
+  background: transparent;
+  color: #203f46;
+  border: 1px solid #78958a;
+}
+
+.neurotrack button:focus-visible {
+  outline: 3px solid #547866;
+  outline-offset: 4px;
+}
+
+/* HERO */
+
+.track-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 36px;
+  background: #203f46;
+  color: #fff9ef;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.track-eyebrow {
+  color: #e8c581;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.track-hero h2 {
+  font-size: 2em;
+  line-height: 1.4;
+  margin: 14px 0;
+  color: #fff9ef;
+  max-width: 480px;
+}
+
+.track-hero p {
+  color: #d9e3d2;
+  max-width: 480px;
+  line-height: 1.8;
+}
+
+.track-hero-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 210px;
+  height: 200px;
+  flex-shrink: 0;
+}
+
+.track-hero-circle {
+  display: grid;
+  place-items: center;
+  width: 135px;
+  height: 135px;
+  border-radius: 50%;
+  background: #d9e3d2;
+  color: #203f46;
+}
+
+.track-orbit {
+  position: absolute;
+  width: 190px;
+  height: 160px;
+  border: 1px dashed #e8c581;
+  border-radius: 50%;
+  transform: rotate(-30deg);
+}
+
+.track-spark {
+  position: absolute;
+  color: #e8c581;
+  font-size: 24px;
+}
+
+.track-spark.one {
+  top: 10px;
+  left: 20px;
+}
+
+.track-spark.two {
+  bottom: 15px;
+  right: 8px;
+}
+
+.track-spark.three {
+  top: 5px;
+  right: 15px;
+}
+
+/* STAT CARDS */
+
+.track-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.track-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 22px;
+  border-radius: 18px;
+}
+
+.track-stat.sage {
+  background: #d9e3d2;
+}
+
+.track-stat.mist {
+  background: #d8e4ea;
+}
+
+.track-stat.amber {
+  background: #f0dfb9;
+}
+
+.track-stat.clay {
+  background: #ead9c9;
+}
+
+.track-stat strong {
+  font-size: 2em;
+  line-height: 1.2;
+}
+
+.track-stat span {
+  font-size: 0.85em;
+  line-height: 1.6;
+}
+
+/* TABS */
+
+.track-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  background: #fff9ef;
+  border-radius: 16px;
+}
+
+.track-tabs button {
+  flex: 1;
+  min-height: 48px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #203f46;
+  font-family: inherit;
+  font-size: 0.9em;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.track-tabs button.active {
+  background: #203f46;
+  color: #fff9ef;
+}
+
+/* PANELS */
+
+.track-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 28px;
+  background: #fff9ef;
+  border: 1px solid #203f4620;
+  border-radius: 22px;
+}
+
+.track-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.track-panel-heading svg {
+  flex-shrink: 0;
+  color: #466b58;
+}
+
+.track-panel h2 {
+  font-size: 1.4em;
+  line-height: 1.4;
+}
+
+.track-panel-heading p {
+  margin-top: 8px;
+  color: #506568;
+  line-height: 1.7;
+  font-size: 0.9em;
+}
+
+/* WEEKLY ACTIVITY */
+
+.track-week-chart {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+  min-height: 210px;
+  padding-top: 12px;
+}
+
+.track-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.track-day strong {
+  font-size: 0.9em;
+}
+
+.track-bar-space {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 150px;
+  width: 100%;
+  max-width: 55px;
+  background: #f5efe3;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.track-bar {
+  width: 100%;
+  background: #547866;
+  border-radius: 8px 8px 0 0;
+}
+
+.track-day span {
+  font-size: 0.8em;
+  color: #506568;
+}
+
+/* MASTERY */
+
+.track-mastery-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.track-mastery-summary strong {
+  font-size: 2.8em;
+  line-height: 1.2;
+}
+
+.track-mastery-summary span {
+  color: #506568;
+}
+
+.track-mastery-bar {
+  display: flex;
+  height: 18px;
+  background: #f5efe3;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.track-mastery-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.track-mastery-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.track-mastery-legend strong {
+  margin-left: auto;
+}
+
+.track-dot {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #203f4630;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* SKILLS */
+
+.track-skill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.track-skill {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background: #f5efe3;
+  border-radius: 16px;
+}
+
+.track-skill-heading,
+.track-skill-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.track-skill p {
+  color: #506568;
+  font-size: 0.9em;
+}
+
+.track-skill-heading span {
+  font-size: 0.85em;
+  font-weight: 700;
+}
+
+.track-skill progress {
+  width: 100%;
+  height: 12px;
+  accent-color: #547866;
+}
+
+.track-skill-bottom {
+  font-size: 0.75em;
+  color: #506568;
+}
+
+/* RECENT ACTIVITY */
+
+.track-activity-list,
+.track-review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.track-activity-list article,
+.track-review-list article {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: #f5efe3;
+  border-radius: 14px;
+}
+
+.track-activity-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  background: #f0dfb9;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.track-activity-text,
+.track-review-list article > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.track-activity-text span,
+.track-review-list article > div span {
+  font-size: 0.8em;
+  color: #506568;
+}
+
+.track-earned-stars {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+}
+
+.track-review-label {
+  background: #d9e3d2;
+  padding: 8px 12px;
+  border-radius: 9px;
+  font-size: 0.75em;
+}
+
+/* GAME ANALYTICS */
+
+.track-game-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.track-game-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 22px;
+  background: #f5efe3;
+  border-radius: 18px;
+}
+
+.track-game-card > svg {
+  color: #466b58;
+}
+
+.track-game-card h3 {
+  font-size: 1.15em;
+}
+
+.track-game-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.85em;
+}
+
+.track-game-stat span {
+  color: #506568;
+}
+
+/* AUDIO COMPARISON */
+
+.track-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.track-comparison article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 24px;
+  background: #d9e3d2;
+  border-radius: 18px;
+}
+
+.track-comparison article:nth-child(2) {
+  background: #d8e4ea;
+}
+
+.track-comparison strong {
+  font-size: 2.5em;
+  line-height: 1.2;
+}
+
+.track-comparison small {
+  color: #506568;
+}
+
+.track-information,
+.track-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+  background: #d8e4ea;
+  border-radius: 16px;
+  line-height: 1.8;
+}
+
+.track-information svg,
+.track-note svg {
+  flex-shrink: 0;
+}
+
+.track-muted {
+  font-size: 0.85em;
+  color: #506568;
+  line-height: 1.8;
+}
+
+.track-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 30px 16px;
+  color: #506568;
+  text-align: center;
+}
+
+/* PERSONALIZED INSIGHT */
+
+.track-insight {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 30px;
+  background: #203f46;
+  color: #fff9ef;
+  border-radius: 22px;
+}
+
+.track-insight-icon {
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  background: #e8c581;
+  color: #203f46;
+  border-radius: 18px;
+  flex-shrink: 0;
+}
+
+.track-insight-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.track-insight-text > span {
+  color: #e8c581;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.track-insight h2 {
+  color: #fff9ef;
+  font-size: 1.5em;
+  line-height: 1.4;
+}
+
+.track-insight p {
+  color: #d9e3d2;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .track-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .track-hero-art {
+    width: 180px;
+  }
+}
+
+@media (max-width: 600px) {
+  .neurotrack {
+    gap: 18px;
+  }
+
+  .track-header {
+    flex-wrap: wrap;
+  }
+
+  .track-header h1 {
+    font-size: 1.9em;
+  }
+
+  .track-hero {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  .track-hero-art {
+    align-self: center;
+    height: 160px;
+  }
+
+  .track-hero h2 {
+    font-size: 1.5em;
+  }
+
+  .track-stats {
+    gap: 10px;
+  }
+
+  .track-stat {
+    padding: 16px;
+  }
+
+  .track-stat strong {
+    font-size: 1.7em;
+  }
+
+  .track-tabs button {
+    flex-basis: 40%;
+  }
+
+  .track-panel {
+    padding: 18px;
+    gap: 20px;
+  }
+
+  .track-week-chart {
+    gap: 6px;
+  }
+
+  .track-bar-space {
+    height: 120px;
+  }
+
+  .track-game-grid,
+  .track-comparison {
+    grid-template-columns: 1fr;
+  }
+
+  .track-skill {
+    padding: 16px;
+  }
+
+  .track-insight {
+    flex-direction: column;
+    padding: 24px;
+  }
+
+  .track-insight button {
+    width: 100%;
+  }
+
+  .track-review-list article {
+    flex-wrap: wrap;
+  }
+
+  .track-review-label {
+    white-space: normal;
+  }
+}

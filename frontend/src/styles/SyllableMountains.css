@@ -1,0 +1,503 @@
+.syllable-mountains {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #203f46;
+  min-width: 0;
+}
+
+.syllable-mountains * {
+  box-sizing: border-box;
+}
+
+.mountain-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.mountain-stars {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: #f0dfb9;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+/* MOUNTAIN BANNER */
+
+.mountain-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px;
+  background: #294656;
+  color: #fff9ef;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.mountain-banner-text {
+  max-width: 450px;
+}
+
+.mountain-kicker {
+  color: #e8c581;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.mountain-banner h1 {
+  font-size: 2.2em;
+  line-height: 1.3;
+  margin: 12px 0;
+  color: #fff9ef;
+}
+
+.mountain-banner p {
+  color: #d8e4ea;
+  line-height: 1.8;
+}
+
+.mountain-art {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.mountain-art svg {
+  width: 100%;
+  display: block;
+}
+
+/* BUTTONS */
+
+.mountain-primary,
+.mountain-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 20px;
+  min-height: 48px;
+  border-radius: 12px;
+  font-size: 0.9em;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mountain-primary {
+  background: #e8c581;
+  color: #203f46;
+  border: 1px solid #c8a25f;
+}
+
+.mountain-outline {
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+}
+
+.syllable-mountains button:focus-visible {
+  outline: 3px solid #547866;
+  outline-offset: 4px;
+}
+
+.syllable-mountains button:disabled {
+  cursor: not-allowed;
+}
+
+.mountain-primary:disabled {
+  opacity: 0.5;
+}
+
+/* MOUNTAIN CHECKPOINTS */
+
+.mountain-progress {
+  padding: 24px;
+  background: #fff9ef;
+  border-radius: 20px;
+}
+
+.mountain-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.9em;
+}
+
+.mountain-checkpoints {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 22px 0;
+}
+
+.mountain-checkpoint {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #d8e4ea;
+  color: #294656;
+  border: 2px solid transparent;
+}
+
+.mountain-checkpoint.current {
+  background: #e8c581;
+  border-color: #203f46;
+}
+
+.mountain-checkpoint.reached {
+  background: #d9e3d2;
+  color: #466b58;
+}
+
+.mountain-progress progress {
+  width: 100%;
+  height: 12px;
+  accent-color: #547866;
+}
+
+/* GAME AREA */
+
+.mountain-game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  background: #fff9ef;
+  border: 1px solid #203f4620;
+  border-radius: 26px;
+  padding: 36px 24px;
+}
+
+.mountain-task {
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #466b58;
+}
+
+.mountain-game h2 {
+  font-size: 1.8em;
+  line-height: 1.3;
+}
+
+.mountain-game > p {
+  max-width: 450px;
+  color: #506568;
+  line-height: 1.8;
+}
+
+.mountain-word {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  background: #d8e4ea;
+  border-radius: 20px;
+  padding: 24px;
+  width: 100%;
+  max-width: 550px;
+}
+
+.mountain-word strong {
+  font-size: 2em;
+  letter-spacing: 1px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.mountain-word button {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  background: #294656;
+  color: #fff9ef;
+  border: none;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+
+/* ANSWER OPTIONS */
+
+.mountain-options {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 550px;
+}
+
+.mountain-option {
+  width: 100%;
+  min-height: 68px;
+  padding: 18px;
+  background: #f5efe3;
+  color: #203f46;
+  border: 2px solid #203f4620;
+  border-radius: 16px;
+  font-size: 1.3em;
+  font-weight: 700;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.mountain-option.selected {
+  background: #e8c581;
+  border-color: #203f46;
+}
+
+.mountain-option.correct {
+  background: #d9e3d2;
+  border-color: #466b58;
+}
+
+.mountain-option:disabled {
+  opacity: 1;
+}
+
+/* HINTS AND FEEDBACK */
+
+.mountain-hint-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 18px;
+  background: #f5efe3;
+  color: #203f46;
+  border: 1px solid #203f4630;
+  border-radius: 12px;
+}
+
+.mountain-hint,
+.mountain-feedback {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 550px;
+  text-align: left;
+  line-height: 1.7;
+}
+
+.mountain-hint {
+  background: #d8e4ea;
+}
+
+.mountain-feedback.correct {
+  background: #d9e3d2;
+}
+
+.mountain-feedback.retry {
+  background: #f0dfb9;
+}
+
+.mountain-hint svg,
+.mountain-feedback svg {
+  flex-shrink: 0;
+}
+
+.mountain-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.mountain-parts span {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fff9ef;
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.mountain-submit {
+  width: 100%;
+  max-width: 550px;
+}
+
+/* ENCOURAGEMENT */
+
+.mountain-encouragement {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px;
+  background: #d8e4ea;
+  border-radius: 18px;
+  line-height: 1.8;
+}
+
+.mountain-encouragement svg {
+  flex-shrink: 0;
+}
+
+/* COMPLETION SCREEN */
+
+.mountain-finish {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 45px 24px;
+  background: #294656;
+  color: #fff9ef;
+  border-radius: 26px;
+  text-align: center;
+}
+
+.mountain-trophy {
+  display: grid;
+  place-items: center;
+  width: 125px;
+  height: 125px;
+  background: #e8c581;
+  color: #203f46;
+  border: 8px solid #c8a25f;
+  border-radius: 50%;
+}
+
+.mountain-finish h1 {
+  font-size: 2em;
+  color: #fff9ef;
+  line-height: 1.3;
+}
+
+.mountain-finish > p {
+  color: #d8e4ea;
+  max-width: 450px;
+  line-height: 1.8;
+}
+
+.mountain-finish-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 650px;
+}
+
+.mountain-finish-stats article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff12;
+  border: 1px solid #ffffff25;
+  border-radius: 16px;
+  padding: 20px 12px;
+}
+
+.mountain-finish-stats svg {
+  color: #e8c581;
+}
+
+.mountain-finish-stats strong {
+  font-size: 1.8em;
+}
+
+.mountain-finish-stats span {
+  font-size: 0.8em;
+  color: #d8e4ea;
+}
+
+.mountain-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 800px) {
+  .mountain-art {
+    width: 180px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .syllable-mountains {
+    gap: 18px;
+  }
+
+  .mountain-banner {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  .mountain-art {
+    align-self: center;
+    width: 200px;
+  }
+
+  .mountain-banner h1 {
+    font-size: 1.7em;
+  }
+
+  .mountain-progress {
+    padding: 16px;
+  }
+
+  .mountain-checkpoint {
+    width: 44px;
+    height: 44px;
+  }
+
+  .mountain-game {
+    padding: 26px 16px;
+    gap: 20px;
+  }
+
+  .mountain-game h2 {
+    font-size: 1.5em;
+  }
+
+  .mountain-word {
+    padding: 18px 12px;
+  }
+
+  .mountain-word strong {
+    font-size: 1.5em;
+  }
+
+  .mountain-option {
+    font-size: 1.05em;
+    padding: 16px 10px;
+  }
+
+  .mountain-finish {
+    padding: 30px 16px;
+  }
+
+  .mountain-finish h1 {
+    font-size: 1.6em;
+  }
+
+  .mountain-finish-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .mountain-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+}

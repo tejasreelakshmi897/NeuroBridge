@@ -1,0 +1,261 @@
+.learning-cycle-panel {
+  background: #fffdf7;
+  color: #203f46;
+  border: 1px solid #203f4620;
+  border-radius: 26px;
+  padding: 30px;
+  margin: 24px 0;
+}
+
+.lc-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.lc-icon {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  background: #e8c581;
+  display: grid;
+  place-items: center;
+}
+
+.lc-kicker {
+  font-size: 0.7em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #466b58;
+}
+
+.lc-heading h2 {
+  margin: 5px 0 0;
+  line-height: 1.3;
+}
+
+.learning-cycle-panel p {
+  line-height: 1.7;
+}
+
+.lc-baseline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.lc-baseline > div {
+  background: #d9e3d2;
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lc-baseline > div:nth-child(2) {
+  background: #d8e4ea;
+}
+
+.lc-baseline > div:nth-child(3) {
+  background: #ead9c9;
+}
+
+.lc-baseline span {
+  font-size: 0.85em;
+}
+
+.lc-baseline strong {
+  font-size: 1.8em;
+}
+
+.lc-baseline .lc-status {
+  font-size: 1.1em;
+}
+
+.lc-confirmations {
+  display: grid;
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.lc-confirmations label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #f5efe3;
+  border-radius: 14px;
+  padding: 16px;
+  cursor: pointer;
+}
+
+.lc-confirmations input {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+  margin-top: 4px;
+  accent-color: #203f46;
+}
+
+.lc-primary,
+.lc-game-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #203f46;
+  color: #fffdf7;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 20px;
+  min-height: 50px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lc-primary:hover,
+.lc-game-button:hover {
+  background: #31565d;
+}
+
+.lc-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lc-success {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #d9e3d2;
+  padding: 20px;
+  border-radius: 16px;
+  margin: 18px 0;
+}
+
+.lc-success > svg,
+.lc-warning > svg,
+.lc-next > svg {
+  flex-shrink: 0;
+}
+
+.lc-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #f4e1d4;
+  color: #713c28;
+  border-radius: 14px;
+  padding: 16px;
+  margin: 18px 0;
+}
+
+.lc-warning p {
+  margin: 0;
+}
+
+.lc-recommendations {
+  display: grid;
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.lc-game {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 18px;
+  background: #f5efe3;
+}
+
+.lc-game-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 15px;
+  background: #e8c581;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.lc-game-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.lc-game-content h3 {
+  margin: 0 0 5px;
+}
+
+.lc-game-content p {
+  margin: 0;
+  text-transform: capitalize;
+  font-size: 0.9em;
+}
+
+.lc-game-content span {
+  font-size: 0.8em;
+  color: #466b58;
+}
+
+.lc-next {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+  background: #d8e4ea;
+  border-radius: 18px;
+  margin-top: 24px;
+}
+
+.lc-note {
+  color: #536963;
+  font-size: 0.85em;
+  margin-top: 22px;
+}
+
+@media (max-width: 650px) {
+  .learning-cycle-panel {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .lc-heading {
+    align-items: flex-start;
+  }
+
+  .lc-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .lc-baseline {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .lc-baseline > div {
+    padding: 16px;
+  }
+
+  .lc-game {
+    flex-wrap: wrap;
+    padding: 16px;
+  }
+
+  .lc-game-button {
+    width: 100%;
+  }
+
+  .lc-primary {
+    width: 100%;
+  }
+
+  .lc-confirmations label {
+    padding: 14px;
+  }
+}

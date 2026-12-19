@@ -1,0 +1,529 @@
+.neuroscan {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #203f46;
+  min-width: 0;
+}
+
+/* HEADER */
+
+.scan-kicker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #466b58;
+}
+
+.scan-header h1 {
+  font-size: 2.4em;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.scan-header p {
+  color: #506568;
+}
+
+.scan-upload-panel,
+.scan-result {
+  background: #fff9ef;
+  border: 1px solid #203f4620;
+  border-radius: 24px;
+  padding: 28px;
+}
+
+.scan-upload-panel h2,
+.scan-result h2 {
+  font-size: 1.4em;
+  margin-bottom: 8px;
+}
+
+.scan-upload-panel > p {
+  color: #506568;
+  font-size: 0.95em;
+}
+
+/* EMPTY STATE */
+
+.scan-empty {
+  min-height: 270px;
+  background: #f5efe3;
+  border: 2px dashed #78958a;
+  border-radius: 20px;
+  margin: 24px 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.scan-empty-icon {
+  background: #d9e3d2;
+  width: 95px;
+  height: 95px;
+  border-radius: 24px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 8px;
+}
+
+.scan-empty p {
+  max-width: 350px;
+  color: #506568;
+  font-size: 0.9em;
+}
+
+/* LIVE CAMERA */
+
+.scan-camera {
+  background: #192b38;
+  color: #fff9ef;
+  border-radius: 22px;
+  overflow: hidden;
+  margin: 24px 0;
+}
+
+.camera-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+}
+
+.camera-topbar > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85em;
+}
+
+.camera-live-dot {
+  width: 9px;
+  height: 9px;
+  background: #a6c4a0;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.camera-icon-button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #ffffff30;
+  background: #ffffff10;
+  color: #fff9ef;
+  border-radius: 12px;
+}
+
+.camera-viewfinder {
+  position: relative;
+  background: #101a20;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 260px;
+}
+
+.camera-viewfinder video {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+}
+
+.camera-guide {
+  position: absolute;
+  top: 9%;
+  bottom: 13%;
+  left: 15%;
+  right: 15%;
+  border: 1px solid #ffffff50;
+  border-radius: 10px;
+  pointer-events: none;
+  box-shadow: 0 0 0 1000px #00000030;
+}
+
+.guide-corner {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border-color: #e8c581;
+  border-style: solid;
+}
+
+.guide-corner.top-left {
+  top: -2px;
+  left: -2px;
+  border-width: 4px 0 0 4px;
+  border-top-left-radius: 10px;
+}
+
+.guide-corner.top-right {
+  top: -2px;
+  right: -2px;
+  border-width: 4px 4px 0 0;
+  border-top-right-radius: 10px;
+}
+
+.guide-corner.bottom-left {
+  bottom: -2px;
+  left: -2px;
+  border-width: 0 0 4px 4px;
+  border-bottom-left-radius: 10px;
+}
+
+.guide-corner.bottom-right {
+  bottom: -2px;
+  right: -2px;
+  border-width: 0 4px 4px 0;
+  border-bottom-right-radius: 10px;
+}
+
+.camera-instruction {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90%;
+  padding: 9px 14px;
+  border-radius: 12px;
+  background: #192b38e8;
+  color: #fff9ef;
+  text-align: center;
+  font-size: 0.8em;
+}
+
+.camera-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  padding: 24px;
+}
+
+.camera-control-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: transparent;
+  color: #fff9ef;
+  border: none;
+  min-width: 65px;
+  font-size: 0.8em;
+}
+
+.camera-control-button:hover {
+  color: #e8c581;
+}
+
+.camera-shutter {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 3px solid #e8c581;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.camera-shutter span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #e8c581;
+  border-radius: 50%;
+}
+
+.camera-shutter:active span {
+  background: #fff9ef;
+}
+
+/* CAPTURED IMAGE */
+
+.scan-preview {
+  background: #e4e9df;
+  border-radius: 20px;
+  margin: 24px 0;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  min-height: 280px;
+  overflow: hidden;
+}
+
+.scan-preview img {
+  display: block;
+  max-width: 70%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* BUTTONS */
+
+.scan-upload-actions,
+.scan-image-actions,
+.scan-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.scan-image-actions {
+  margin-top: 14px;
+}
+
+.scan-primary,
+.scan-secondary,
+.scan-extract {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-weight: 700;
+  font-size: 0.9em;
+  min-height: 50px;
+}
+
+.scan-primary {
+  background: #203f46;
+  color: #fff9ef;
+  border: 1px solid #203f46;
+}
+
+.scan-primary:hover {
+  background: #31565d;
+}
+
+.scan-secondary {
+  background: #d9e3d2;
+  color: #203f46;
+  border: 1px solid transparent;
+}
+
+.scan-secondary:hover {
+  border-color: #78958a;
+}
+
+.scan-extract {
+  width: 100%;
+  background: #e8c581;
+  color: #203f46;
+  border: none;
+  margin-top: 24px;
+}
+
+.neuroscan button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* OCR PROGRESS */
+
+.scan-progress {
+  margin-top: 24px;
+  background: #f5efe3;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.scan-progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 0.9em;
+}
+
+.scan-progress progress {
+  width: 100%;
+  height: 12px;
+  accent-color: #547866;
+}
+
+/* EXTRACTED TEXT */
+
+.scan-result-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.scan-result-heading svg {
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.scan-result-heading p {
+  color: #506568;
+  font-size: 0.9em;
+}
+
+.scan-result textarea {
+  width: 100%;
+  background: #f5efe3;
+  color: #203f46;
+  border: 1px solid #203f4640;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 24px 0;
+  line-height: 1.8;
+  font-size: 1em;
+  resize: vertical;
+  min-height: 220px;
+}
+
+/* MESSAGES */
+
+.scan-success,
+.scan-error {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 14px;
+}
+
+.scan-success {
+  background: #d9e3d2;
+}
+
+.scan-error {
+  background: #f3d9d0;
+  color: #743a2c;
+}
+
+.scan-success svg,
+.scan-error svg {
+  flex-shrink: 0;
+}
+
+/* SCANNING TIPS */
+
+.scan-tips {
+  background: #d8e4ea;
+  padding: 24px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.scan-tips h3 {
+  font-size: 1.2em;
+  margin-bottom: 6px;
+}
+
+.scan-tips > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95em;
+}
+
+.scan-tips svg {
+  flex-shrink: 0;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .neuroscan {
+    gap: 18px;
+  }
+
+  .scan-header h1 {
+    font-size: 1.9em;
+  }
+
+  .scan-upload-panel,
+  .scan-result {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .scan-empty {
+    min-height: 240px;
+    padding: 20px;
+  }
+
+  .scan-camera {
+    border-radius: 16px;
+  }
+
+  .camera-topbar {
+    padding: 12px;
+  }
+
+  .camera-viewfinder {
+    min-height: 240px;
+  }
+
+  .camera-viewfinder video {
+    max-height: 420px;
+  }
+
+  .camera-guide {
+    left: 10%;
+    right: 10%;
+  }
+
+  .camera-controls {
+    gap: 18px;
+    padding: 20px 10px;
+  }
+
+  .camera-shutter {
+    width: 68px;
+    height: 68px;
+  }
+
+  .camera-instruction {
+    font-size: 0.7em;
+  }
+
+  .scan-upload-actions,
+  .scan-result-actions {
+    flex-direction: column;
+  }
+
+  .scan-image-actions button {
+    flex: 1;
+  }
+
+  .scan-preview {
+    padding: 14px;
+    min-height: 220px;
+  }
+
+  .scan-preview img {
+    max-width: 80%;
+    max-height: 300px;
+  }
+
+  .scan-result textarea {
+    padding: 14px;
+  }
+
+  .scan-tips {
+    padding: 20px;
+  }
+}

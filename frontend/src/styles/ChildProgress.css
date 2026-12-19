@@ -1,0 +1,587 @@
+
+.cp-page {
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  color: #203f46;
+  overflow-wrap: anywhere;
+}
+
+.cp-page * {
+  box-sizing: border-box;
+}
+
+.cp-page p {
+  color: #536963;
+  line-height: 1.8;
+}
+
+.cp-page h1,
+.cp-page h2,
+.cp-page h3 {
+  line-height: 1.4;
+}
+
+/* HERO */
+
+.cp-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 35px;
+  margin-bottom: 25px;
+  background: #d9e3d2;
+  border-radius: 26px;
+}
+
+.cp-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #416963;
+}
+
+.cp-hero h1 {
+  font-size: clamp(28px, 4vw, 43px);
+  margin: 12px 0;
+}
+
+.cp-hero p {
+  max-width: 600px;
+}
+
+.cp-hero-icon {
+  display: grid;
+  place-items: center;
+  width: 100px;
+  height: 100px;
+  background: #fffdf7;
+  border-radius: 25px;
+  flex-shrink: 0;
+}
+
+/* CONNECTION */
+
+.cp-connection {
+  padding: 40px 25px;
+  text-align: center;
+  background: #fffdf7;
+  border: 1px solid #dce3d6;
+  border-radius: 24px;
+}
+
+.cp-lock {
+  display: grid;
+  place-items: center;
+  width: 85px;
+  height: 85px;
+  margin: auto;
+  background: #d8e4ea;
+  border-radius: 24px;
+}
+
+.cp-connection p {
+  max-width: 550px;
+  margin: 15px auto;
+}
+
+.cp-demo-note {
+  max-width: 650px;
+  padding: 20px;
+  margin: 25px auto;
+  background: #f5efe3;
+  border-radius: 15px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.cp-demo-banner {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  margin: 20px 0;
+  background: #f0dfb8;
+  border-radius: 16px;
+}
+
+.cp-demo-banner > div {
+  flex: 1;
+}
+
+.cp-demo-banner p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* BUTTONS */
+
+.cp-primary,
+.cp-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 49px;
+  padding: 12px 20px;
+  border-radius: 13px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cp-primary {
+  background: #203f46;
+  border: 1px solid #203f46;
+  color: #fffdf7;
+}
+
+.cp-secondary {
+  background: #fffdf7;
+  border: 1px solid #c5d2c3;
+  color: #203f46;
+}
+
+.cp-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.cp-heading h2 {
+  margin: 12px 0;
+}
+
+/* STATS */
+
+.cp-stats {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0;
+}
+
+.cp-stat {
+  padding: 24px;
+  background: #fffdf7;
+  border: 1px solid #dce3d6;
+  border-radius: 22px;
+}
+
+.cp-icon {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+
+.cp-icon.sage {
+  background: #d9e3d2;
+}
+
+.cp-icon.mist {
+  background: #d8e4ea;
+}
+
+.cp-icon.amber {
+  background: #f0dfb8;
+}
+
+.cp-stat strong {
+  display: block;
+  font-size: 36px;
+  margin-top: 14px;
+}
+
+.cp-stat h3 {
+  font-size: 18px;
+  margin: 6px 0;
+}
+
+.cp-stat p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* TABS */
+
+.cp-tabs,
+.cp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+/* CARDS */
+
+.cp-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.cp-card {
+  padding: 27px;
+  background: #fffdf7;
+  border: 1px solid #dce3d6;
+  border-radius: 23px;
+  margin: 24px 0;
+  min-width: 0;
+}
+
+.cp-grid .cp-card {
+  margin: 0;
+}
+
+.cp-card h2 {
+  font-size: 24px;
+  margin: 15px 0 10px;
+}
+
+.cp-empty {
+  padding: 20px;
+  background: #f5efe3;
+  border-radius: 14px;
+  color: #536963;
+  line-height: 1.8;
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+/* STRENGTHS AND SUPPORT */
+
+.cp-strength {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  margin: 12px 0;
+  background: #d9e3d2;
+  border-radius: 14px;
+}
+
+.cp-strength svg {
+  flex-shrink: 0;
+  color: #416963;
+}
+
+.cp-strength p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+.cp-support-item {
+  padding: 18px;
+  margin: 12px 0;
+  background: #f5efe3;
+  border-radius: 14px;
+}
+
+.cp-support-item p {
+  margin: 8px 0 0;
+  font-size: 16px;
+}
+
+/* MILESTONES */
+
+.cp-milestone {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid #dce3d6;
+}
+
+.cp-milestone:last-child {
+  border-bottom: none;
+}
+
+.cp-milestone h3 {
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.cp-milestone p {
+  font-size: 15px;
+  margin: 0;
+}
+
+.cp-activity-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.cp-stars {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #856327;
+  font-weight: 700;
+}
+
+/* RECOMMENDATIONS */
+
+.cp-recommendation {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 28px;
+  margin: 25px 0;
+  background: #f0dfb8;
+  border-radius: 23px;
+}
+
+.cp-recommendation > svg {
+  flex-shrink: 0;
+}
+
+.cp-recommendation span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cp-recommendation h2 {
+  margin: 12px 0;
+}
+
+.cp-recommendation .cp-primary {
+  margin-top: 10px;
+}
+
+/* SKILL CARDS */
+
+.cp-status {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cp-good {
+  background: #d9e3d2;
+}
+
+.cp-growing {
+  background: #d8e4ea;
+}
+
+.cp-support {
+  background: #f0dfb8;
+}
+
+.cp-neutral {
+  background: #f5efe3;
+}
+
+.cp-progress {
+  display: block;
+  width: 100%;
+  height: 12px;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 15px 0 10px;
+  background: #e5ebdf;
+  accent-color: #547866;
+}
+
+.cp-progress::-webkit-progress-bar {
+  background: #e5ebdf;
+}
+
+.cp-progress::-webkit-progress-value {
+  background: #547866;
+  border-radius: 15px;
+}
+
+.cp-progress::-moz-progress-bar {
+  background: #547866;
+  border-radius: 15px;
+}
+
+.cp-skill small {
+  color: #536963;
+  font-size: 13px;
+}
+
+.cp-home-tip {
+  padding: 20px;
+  background: #f5efe3;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.cp-home-tip p {
+  margin: 8px 0 0;
+  font-size: 16px;
+}
+
+.cp-game {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #416963;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* WEEKLY ACTIVITY */
+
+.cp-week {
+  display: grid;
+  grid-template-columns:
+    repeat(7, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.cp-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.cp-bar-track {
+  position: relative;
+  width: 100%;
+  max-width: 55px;
+  height: 150px;
+  background: #f5efe3;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.cp-bar {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: #789b82;
+  border-radius: 10px 10px 0 0;
+}
+
+.cp-day span {
+  font-size: 12px;
+  color: #536963;
+  text-align: center;
+}
+
+/* PRIVACY NOTE */
+
+.cp-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 23px;
+  margin: 25px 0;
+  background: #e5ebdf;
+  border-radius: 19px;
+}
+
+.cp-note svg {
+  flex-shrink: 0;
+}
+
+.cp-note h3 {
+  margin: 0 0 8px;
+}
+
+.cp-note p {
+  font-size: 15px;
+  margin: 0;
+}
+
+.cp-page button:focus-visible {
+  outline: 3px solid #547866;
+  outline-offset: 3px;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  .cp-hero {
+    padding: 24px 18px;
+    gap: 12px;
+  }
+
+  .cp-hero-icon {
+    width: 62px;
+    height: 62px;
+    border-radius: 18px;
+  }
+
+  .cp-hero-icon svg {
+    width: 33px;
+    height: 33px;
+  }
+
+  .cp-hero p {
+    font-size: 15px;
+  }
+
+  .cp-grid,
+  .cp-stats {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .cp-card,
+  .cp-stat {
+    padding: 20px;
+  }
+
+  .cp-tabs button {
+    flex: 1 1 130px;
+  }
+
+  .cp-demo-banner {
+    flex-wrap: wrap;
+  }
+
+  .cp-demo-banner button {
+    width: 100%;
+  }
+
+  .cp-recommendation {
+    padding: 20px;
+    gap: 12px;
+  }
+
+  .cp-recommendation > svg {
+    width: 25px;
+  }
+
+  .cp-week {
+    gap: 7px;
+  }
+
+  .cp-bar-track {
+    height: 115px;
+  }
+
+  .cp-day span {
+    font-size: 10px;
+  }
+
+  .cp-note {
+    padding: 18px;
+  }
+
+  .cp-actions button {
+    width: 100%;
+  }
+
+}

@@ -1,0 +1,401 @@
+.neurovoice {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #203f46;
+  min-width: 0;
+}
+
+.voice-kicker {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #466b58;
+}
+
+.voice-header h1 {
+  font-size: 2.4em;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.voice-header p,
+.voice-panel p {
+  color: #506568;
+  line-height: 1.7;
+}
+
+.voice-panel {
+  background: #fff9ef;
+  border: 1px solid #203f4620;
+  border-radius: 24px;
+  padding: 28px;
+  min-width: 0;
+}
+
+.voice-panel h2 {
+  font-size: 1.4em;
+  margin-bottom: 12px;
+}
+
+/* READING PASSAGES */
+
+.voice-passages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.voice-passage-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px;
+  border-radius: 18px;
+  background: #d9e3d2;
+  color: #203f46;
+  border: 2px solid transparent;
+  text-align: left;
+  min-width: 0;
+}
+
+.voice-passage-card:nth-child(2) {
+  background: #d8e4ea;
+}
+
+.voice-passage-card:nth-child(3) {
+  background: #ead9c9;
+}
+
+.voice-passage-card span {
+  font-size: 0.8em;
+}
+
+.voice-passage-card.voice-selected {
+  border-color: #203f46;
+}
+
+.voice-panel textarea {
+  box-sizing: border-box;
+  width: 100%;
+  resize: vertical;
+  min-height: 140px;
+  background: #f5efe3;
+  color: #203f46;
+  border: 1px solid #203f4640;
+  border-radius: 14px;
+  padding: 20px;
+  font-size: 1.05em;
+  line-height: 1.8;
+  margin: 16px 0;
+}
+
+/* RECORDING AREA */
+
+.voice-recording-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 40px 25px;
+  border-radius: 24px;
+  background: #d8e4ea;
+}
+
+.voice-recording-panel h2 {
+  font-size: 1.5em;
+}
+
+.voice-recording-panel p {
+  max-width: 420px;
+  line-height: 1.7;
+}
+
+.voice-mic-circle {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #203f46;
+  color: #fff9ef;
+  display: grid;
+  place-items: center;
+  border: 8px solid #b9cdd2;
+}
+
+.voice-mic-circle.voice-recording {
+  background: #547866;
+  border-color: #a8c6aa;
+}
+
+.voice-recording-status {
+  font-size: 0.85em;
+  color: #405b60;
+}
+
+/* BUTTONS */
+
+.voice-primary,
+.voice-secondary,
+.voice-stop {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 20px;
+  min-height: 48px;
+  border-radius: 12px;
+  font-size: 0.9em;
+  font-weight: 700;
+}
+
+.voice-primary {
+  background: #203f46;
+  color: #fff9ef;
+  border: 1px solid #203f46;
+}
+
+.voice-secondary {
+  background: #d9e3d2;
+  color: #203f46;
+  border: 1px solid transparent;
+}
+
+.voice-stop {
+  background: #ead9c9;
+  color: #743a2c;
+  border: 1px solid #743a2c;
+}
+
+.neurovoice button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.neurovoice button:focus-visible,
+.neurovoice textarea:focus-visible,
+.neurovoice input:focus-visible {
+  outline: 3px solid #547866;
+  outline-offset: 3px;
+}
+
+.voice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.voice-interim {
+  padding: 12px;
+  background: #d8e4ea;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* READING STATISTICS */
+
+.voice-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.voice-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px;
+  border-radius: 16px;
+}
+
+.voice-stat span {
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+.voice-stat strong {
+  font-size: 1.8em;
+}
+
+.voice-stat.sage {
+  background: #d9e3d2;
+}
+
+.voice-stat.mist {
+  background: #d8e4ea;
+}
+
+.voice-stat.amber {
+  background: #f0dfb9;
+}
+
+.voice-stat.clay {
+  background: #ead9c9;
+}
+
+/* WORD ALIGNMENT */
+
+.voice-alignment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.voice-word {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.voice-word small,
+.voice-word span {
+  font-size: 0.75em;
+}
+
+.voice-word.correct {
+  background: #d9e3d2;
+}
+
+.voice-word.omission {
+  background: #f0dfb9;
+}
+
+.voice-word.substitution {
+  background: #ead9c9;
+}
+
+.voice-word.insertion,
+.voice-word.repetition {
+  background: #d8e4ea;
+}
+
+/* PERSONAL WORD MEMORY */
+
+.voice-word-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.voice-word-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 18px;
+  background: #f5efe3;
+  border: 1px solid #203f4630;
+  border-radius: 12px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.voice-word-option input {
+  width: 20px;
+  height: 20px;
+  accent-color: #203f46;
+}
+
+/* MESSAGES */
+
+.voice-error,
+.voice-success,
+.voice-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px;
+  border-radius: 16px;
+  line-height: 1.7;
+}
+
+.voice-error {
+  background: #f3d9d0;
+  color: #743a2c;
+}
+
+.voice-success {
+  background: #d9e3d2;
+  margin-top: 18px;
+}
+
+.voice-note {
+  background: #d8e4ea;
+}
+
+.voice-note p {
+  margin-top: 8px;
+  font-size: 0.9em;
+}
+
+.voice-note svg,
+.voice-success svg,
+.voice-error svg {
+  flex-shrink: 0;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .neurovoice {
+    gap: 18px;
+  }
+
+  .voice-header h1 {
+    font-size: 1.9em;
+  }
+
+  .voice-panel {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .voice-passages {
+    grid-template-columns: 1fr;
+  }
+
+  .voice-passage-card {
+    padding: 16px;
+  }
+
+  .voice-recording-panel {
+    padding: 28px 18px;
+  }
+
+  .voice-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .voice-stat {
+    padding: 15px;
+  }
+
+  .voice-stat strong {
+    font-size: 1.5em;
+  }
+
+  .voice-actions {
+    flex-direction: column;
+  }
+
+  .voice-panel textarea {
+    padding: 14px;
+  }
+
+  .voice-word {
+    padding: 12px;
+  }
+}

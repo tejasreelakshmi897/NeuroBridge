@@ -1,0 +1,518 @@
+.letter-kingdom {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #203f46;
+  min-width: 0;
+}
+
+.letter-kingdom * {
+  box-sizing: border-box;
+}
+
+.kingdom-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.kingdom-stars {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: #f0dfb9;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+/* BANNER */
+
+.kingdom-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px;
+  background: #45485f;
+  color: #fff9ef;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.kingdom-banner-text {
+  max-width: 450px;
+}
+
+.kingdom-kicker {
+  color: #e8c581;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.kingdom-banner h1 {
+  color: #fff9ef;
+  font-size: 2.2em;
+  line-height: 1.3;
+  margin: 12px 0;
+}
+
+.kingdom-banner p {
+  color: #e3dce9;
+  line-height: 1.8;
+}
+
+.kingdom-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 210px;
+  height: 190px;
+  flex-shrink: 0;
+}
+
+.kingdom-moon {
+  position: absolute;
+  width: 85px;
+  height: 85px;
+  background: #e8c581;
+  border-radius: 50%;
+  top: 0;
+  right: 10px;
+}
+
+.kingdom-castle {
+  position: relative;
+  z-index: 2;
+  color: #e3dce9;
+  fill: #666980;
+}
+
+.kingdom-spark {
+  position: absolute;
+  color: #e8c581;
+  font-size: 24px;
+}
+
+.kingdom-spark.one {
+  top: 12px;
+  left: 8px;
+}
+
+.kingdom-spark.two {
+  bottom: 22px;
+  right: 5px;
+}
+
+.kingdom-spark.three {
+  bottom: 10px;
+  left: 18px;
+}
+
+/* BUTTONS */
+
+.kingdom-primary,
+.kingdom-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 0.9em;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kingdom-primary {
+  background: #e8c581;
+  color: #203f46;
+  border: 1px solid #c8a25f;
+}
+
+.kingdom-outline {
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+}
+
+.letter-kingdom button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.letter-kingdom button:focus-visible {
+  outline: 3px solid #547866;
+  outline-offset: 4px;
+}
+
+/* PROGRESS */
+
+.kingdom-progress {
+  background: #fff9ef;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+.kingdom-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.9em;
+}
+
+.kingdom-checkpoints {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 22px 0;
+}
+
+.kingdom-checkpoint {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #e3dce9;
+  color: #45485f;
+  border: 2px solid transparent;
+}
+
+.kingdom-checkpoint.current {
+  background: #e8c581;
+  border-color: #203f46;
+}
+
+.kingdom-checkpoint.built {
+  background: #d9e3d2;
+  color: #466b58;
+}
+
+.kingdom-progress progress {
+  width: 100%;
+  height: 12px;
+  accent-color: #547866;
+}
+
+/* GAME AREA */
+
+.kingdom-game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 36px 24px;
+  background: #fff9ef;
+  border: 1px solid #203f4620;
+  border-radius: 26px;
+  text-align: center;
+}
+
+.kingdom-task {
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #466b58;
+}
+
+.kingdom-game h2 {
+  font-size: 1.8em;
+  line-height: 1.3;
+}
+
+.kingdom-game > p {
+  max-width: 450px;
+  color: #506568;
+  line-height: 1.8;
+}
+
+.kingdom-letter-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 550px;
+  min-height: 180px;
+  padding: 24px;
+  background: #e3dce9;
+  border-radius: 20px;
+}
+
+.kingdom-large-letter {
+  font-family: inherit;
+  font-size: 5em;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.kingdom-missing-word {
+  font-size: 2.5em;
+  line-height: 1.5;
+  letter-spacing: 3px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.kingdom-audio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 18px;
+  background: #45485f;
+  color: #fff9ef;
+  border: none;
+  border-radius: 12px;
+}
+
+/* LETTER OPTIONS */
+
+.kingdom-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 550px;
+}
+
+.kingdom-option {
+  display: grid;
+  place-items: center;
+  min-height: 105px;
+  padding: 12px;
+  background: #f5efe3;
+  color: #203f46;
+  border: 2px solid #203f4630;
+  border-radius: 18px;
+  font-family: inherit;
+  font-size: 3em;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kingdom-option.selected {
+  background: #e8c581;
+  border-color: #203f46;
+}
+
+.kingdom-option.correct {
+  background: #d9e3d2;
+  border-color: #466b58;
+}
+
+.kingdom-option:disabled {
+  opacity: 1;
+}
+
+/* HINTS AND FEEDBACK */
+
+.kingdom-hint,
+.kingdom-feedback {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 550px;
+  text-align: left;
+  line-height: 1.7;
+}
+
+.kingdom-hint {
+  background: #e3dce9;
+}
+
+.kingdom-feedback.correct {
+  background: #d9e3d2;
+}
+
+.kingdom-feedback.retry {
+  background: #f0dfb9;
+}
+
+.kingdom-hint svg,
+.kingdom-feedback svg {
+  flex-shrink: 0;
+}
+
+.kingdom-submit {
+  width: 100%;
+  max-width: 550px;
+}
+
+/* ENCOURAGEMENT */
+
+.kingdom-encouragement {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px;
+  background: #e3dce9;
+  border-radius: 18px;
+  line-height: 1.8;
+}
+
+.kingdom-encouragement svg {
+  flex-shrink: 0;
+}
+
+/* COMPLETION SCREEN */
+
+.kingdom-finish {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 45px 24px;
+  background: #45485f;
+  color: #fff9ef;
+  border-radius: 26px;
+  text-align: center;
+}
+
+.kingdom-medallion {
+  display: grid;
+  place-items: center;
+  width: 125px;
+  height: 125px;
+  background: #e8c581;
+  color: #203f46;
+  border: 8px solid #c8a25f;
+  border-radius: 50%;
+}
+
+.kingdom-finish h1 {
+  font-size: 2em;
+  line-height: 1.3;
+  color: #fff9ef;
+}
+
+.kingdom-finish > p {
+  max-width: 450px;
+  color: #e3dce9;
+  line-height: 1.8;
+}
+
+.kingdom-finish-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 650px;
+}
+
+.kingdom-finish-stats article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff12;
+  border: 1px solid #ffffff25;
+  border-radius: 16px;
+  padding: 20px 12px;
+}
+
+.kingdom-finish-stats svg {
+  color: #e8c581;
+}
+
+.kingdom-finish-stats strong {
+  font-size: 1.8em;
+}
+
+.kingdom-finish-stats span {
+  color: #e3dce9;
+  font-size: 0.8em;
+}
+
+.kingdom-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .letter-kingdom {
+    gap: 18px;
+  }
+
+  .kingdom-banner {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  .kingdom-art {
+    align-self: center;
+    height: 155px;
+  }
+
+  .kingdom-banner h1 {
+    font-size: 1.7em;
+  }
+
+  .kingdom-progress {
+    padding: 16px;
+  }
+
+  .kingdom-checkpoint {
+    width: 44px;
+    height: 44px;
+  }
+
+  .kingdom-game {
+    padding: 26px 16px;
+    gap: 20px;
+  }
+
+  .kingdom-game h2 {
+    font-size: 1.5em;
+  }
+
+  .kingdom-large-letter {
+    font-size: 4em;
+  }
+
+  .kingdom-missing-word {
+    font-size: 1.8em;
+  }
+
+  .kingdom-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .kingdom-option {
+    min-height: 85px;
+    font-size: 2.5em;
+  }
+
+  .kingdom-finish {
+    padding: 30px 16px;
+  }
+
+  .kingdom-finish h1 {
+    font-size: 1.6em;
+  }
+
+  .kingdom-finish-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .kingdom-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+}

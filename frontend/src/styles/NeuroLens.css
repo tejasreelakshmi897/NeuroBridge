@@ -1,0 +1,418 @@
+.neurolens {
+  color: #203f46;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.lens-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.lens-kicker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #466b58;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.lens-header h1 {
+  font-size: 2.4em;
+  line-height: 1.2;
+  margin: 10px 0;
+}
+
+.lens-header p {
+  color: #506568;
+}
+
+.lens-header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.lens-icon-button {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 1px solid #203f4630;
+  border-radius: 12px;
+  color: #203f46;
+}
+
+.lens-icon-button:hover {
+  background: #d9e3d2;
+}
+
+/* PANELS */
+
+.lens-import,
+.lens-settings,
+.lens-reader,
+.lens-memory {
+  background: #fff9ef;
+  border: 1px solid #203f4620;
+  border-radius: 22px;
+  padding: 26px;
+  min-width: 0;
+}
+
+.lens-import h2,
+.lens-memory h2,
+.lens-settings h2 {
+  font-size: 1.35em;
+}
+
+.lens-import textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 140px;
+  border: 1px solid #203f4640;
+  border-radius: 14px;
+  background: #f5efe3;
+  color: #203f46;
+  padding: 16px;
+  margin: 18px 0;
+  line-height: 1.7;
+  font-size: 1em;
+}
+
+.lens-import-actions,
+.lens-toolbar,
+.lens-word-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.lens-primary,
+.lens-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 0.9em;
+  font-weight: 700;
+  min-height: 48px;
+}
+
+.lens-primary {
+  background: #203f46;
+  border: 1px solid #203f46;
+  color: #fff9ef;
+}
+
+.lens-primary:hover {
+  background: #31565d;
+}
+
+.lens-secondary {
+  background: #d9e3d2;
+  color: #203f46;
+  border: 1px solid transparent;
+}
+
+.neurolens button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lens-file-name {
+  color: #506568;
+  font-size: 0.85em;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* READING SETTINGS */
+
+.lens-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lens-settings-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lens-settings select {
+  width: 100%;
+  padding: 12px;
+  background: #f5efe3;
+  color: #203f46;
+  border: 1px solid #203f4640;
+  border-radius: 10px;
+}
+
+.lens-theme-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.lens-theme-options button {
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-transform: capitalize;
+  color: #203f46;
+  font-size: 0.85em;
+}
+
+.neurolens .lens-selected {
+  border: 2px solid #203f46;
+}
+
+.neurolens input[type="range"] {
+  width: 100%;
+  accent-color: #203f46;
+  min-height: 32px;
+}
+
+/* READING AREA */
+
+.lens-speed {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 0.9em;
+}
+
+.lens-speed label {
+  flex-shrink: 0;
+}
+
+.lens-reading-area {
+  position: relative;
+  padding: 35px;
+  border-radius: 18px;
+  min-height: 240px;
+  overflow: hidden;
+}
+
+.lens-reading-text {
+  position: relative;
+  z-index: 1;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-width: 75ch;
+  margin: auto;
+  text-align: left;
+}
+
+.lens-word {
+  display: inline;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  min-height: 0;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.lens-word:hover {
+  background: #d9e3d2;
+}
+
+.lens-word.lens-highlight {
+  background: #e8c581;
+  box-shadow: 0 0 0 3px #e8c581;
+}
+
+.lens-ruler {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: #e8c58170;
+  border-top: 1px solid #a58b55;
+  border-bottom: 1px solid #a58b55;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.lens-tip {
+  color: #506568;
+  font-size: 0.85em;
+  margin-top: 16px;
+}
+
+.lens-word-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  background: #d8e4ea;
+  padding: 22px;
+  border-radius: 16px;
+  margin-top: 20px;
+}
+
+.lens-word-panel p {
+  font-size: 0.8em;
+}
+
+.lens-word-panel h2 {
+  font-size: 1.5em;
+  overflow-wrap: anywhere;
+}
+
+.lens-message {
+  padding: 16px 20px;
+  background: #d9e3d2;
+  border-radius: 12px;
+}
+
+/* WORD MEMORY */
+
+.lens-memory-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.lens-memory-heading p {
+  font-size: 0.9em;
+  color: #506568;
+}
+
+.lens-empty {
+  background: #f5efe3;
+  padding: 25px;
+  border-radius: 14px;
+  color: #506568;
+}
+
+.lens-memory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.lens-memory-card {
+  background: #d9e3d2;
+  padding: 16px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+
+.lens-memory-actions {
+  display: flex;
+  gap: 7px;
+}
+
+/* DISTRACTION-FREE MODE */
+
+.lens-focus-mode {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  overflow-y: auto;
+  background: #f5efe3;
+  padding: 30px max(5%, calc((100vw - 1000px) / 2));
+}
+
+.lens-focus-mode .lens-reading-area {
+  min-height: 45vh;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .neurolens {
+    gap: 18px;
+  }
+
+  .lens-header {
+    align-items: flex-start;
+  }
+
+  .lens-header h1 {
+    font-size: 1.8em;
+  }
+
+  .lens-header p {
+    font-size: 0.85em;
+  }
+
+  .lens-import,
+  .lens-settings,
+  .lens-reader,
+  .lens-memory {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .lens-toolbar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lens-toolbar button {
+    padding: 10px;
+    font-size: 0.8em;
+  }
+
+  .lens-import-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lens-reading-area {
+    padding: 20px;
+  }
+
+  .lens-speed {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .lens-theme-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lens-memory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lens-word-actions {
+    width: 100%;
+  }
+
+  .lens-word-actions button {
+    flex: 1;
+  }
+
+  .lens-focus-mode {
+    padding: 20px 5%;
+  }
+}
